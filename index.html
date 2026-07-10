@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conduit Bend &amp; Fill</title>
+<style>
+  :root {
+    color-scheme: dark light;
+    --bg: #1b1c1e;
+    --bg-panel: #26272a;
+    --text: #f2f2f0;
+    --muted: #a9abb0;
+    --accent: #ff6b00;
+    --accent-soft: #3a2313;
+    --border: #38393d;
+    --link: #ff8f3d;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f7f7f5;
+      --bg-panel: #ffffff;
+      --text: #1c1c1e;
+      --muted: #5c5e63;
+      --accent: #c45200;
+      --accent-soft: #ffe9d6;
+      --border: #e2e2e0;
+      --link: #b74a00;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 64px;
+    line-height: 1.7;
+    color: var(--text);
+    background: var(--bg);
+  }
+  .hero { text-align: center; margin-bottom: 48px; }
+  h1 { color: var(--accent); font-size: 2em; margin-bottom: 8px; }
+  p.tagline { color: var(--muted); font-size: 1.1em; margin-top: 0; }
+  .price-badge {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.95em;
+  }
+  h2 { color: var(--accent); font-size: 1.3em; margin-top: 2.5em; }
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+  }
+  .feature-card {
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .feature-card h3 { margin: 0 0 8px; font-size: 1.02em; color: var(--text); }
+  .feature-card p { margin: 0; color: var(--muted); font-size: 0.92em; }
+  .disclaimer {
+    margin-top: 40px;
+    padding: 16px 20px;
+    border-radius: 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent);
+    color: var(--text);
+    font-size: 0.92em;
+  }
+  nav.links {
+    margin-top: 40px;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+  }
+  nav.links a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  nav.links a:hover { background: var(--bg-panel); }
+  footer {
+    margin-top: 64px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85em;
+    color: var(--muted);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Conduit Bend &amp; Fill</h1>
+  <p class="tagline">Conduit fill, bending, and box fill — one reference tool for the job site.</p>
+  <span class="price-badge">$6.99 · One-time purchase · No ads, no subscription</span>
+</div>
+
+<h2>What's Inside</h2>
+<div class="feature-grid">
+  <div class="feature-card">
+    <h3>Conduit Fill Calculator</h3>
+    <p>Pick EMT or PVC Schedule 40, add wire gauges and counts, and get the fill % against the conductor-count-based limit — with a pass/fail check and a recommended minimum size.</p>
+  </div>
+  <div class="feature-card">
+    <h3>Offset Bends</h3>
+    <p>Angle + rise → mark spacing and shrink, for the standard 10°/22.5°/30°/45°/60° bends.</p>
+  </div>
+  <div class="feature-card">
+    <h3>3-Point &amp; 4-Point Saddles</h3>
+    <p>Clear a single obstruction or a wide one, with the matching center/side bend combination.</p>
+  </div>
+  <div class="feature-card">
+    <h3>90° Stub-Up Deduct</h3>
+    <p>Desired stub height → hand-bender deduct → exact mark position on the conduit.</p>
+  </div>
+  <div class="feature-card">
+    <h3>Box Fill Calculator</h3>
+    <p>Conductors, device yokes, clamp, and grounds → required volume vs. the box's listed capacity.</p>
+  </div>
+  <div class="feature-card">
+    <h3>Calculation History</h3>
+    <p>Every calculation is saved automatically. Tap a past entry to reopen it with the same inputs.</p>
+  </div>
+</div>
+
+<div class="disclaimer">
+  Reference tool based on common NEC values. Always verify with the current NEC edition and local codes.
+  Works fully offline — nothing you enter ever leaves your device.
+</div>
+
+<nav class="links">
+  <a href="support.html">Support</a>
+  <a href="privacy.html">Privacy Policy</a>
+</nav>
+
+<footer>Conduit Bend &amp; Fill</footer>
+</body>
+</html>
